@@ -30,3 +30,20 @@ User → Web → App → DB
 - Windows
 - Instance Type: t2.micro (Free Tier)
 
+## 🏗 Architecture Diagram
+
+-<img width="392" height="392" alt="architecture png" src="https://github.com/user-attachments/assets/0a2ffac2-a2b4-42c8-81bc-195a8e1f0295" />
+
+### 📄 Project Documentation
+
+[Project Documentation.pdf](https://github.com/user-attachments/files/24770529/Project.Documentation.pdf)
+
+🔧 Tools Used:
+- AWS VPC
+- EC2
+- ALB
+- NAT Gateway
+
+📌 Cost: Free Tier (₹0)
+
+
